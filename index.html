@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TopCell - Loja de Eletrônicos</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+    }
+    header {
+      background-color: #d32f2f; /* vermelho */
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #fbc02d; /* amarelo */
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #000000;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card h3 {
+      margin-bottom: 10px;
+    }
+    footer {
+      background-color: #d32f2f; /* vermelho */
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>TopCell</h1>
+    <p>Sua loja de celulares e eletrônicos</p>
+  </header>
+
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Produtos</a>
+    <a href="#">Promoções</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <div class="container">
+    <h2>Produtos em destaque</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Smartphones</h3>
+        <p>As melhores marcas e modelos do mercado.</p>
+      </div>
+      <div class="card">
+        <h3>Acessórios</h3>
+        <p>Capas, fones, carregadores e muito mais.</p>
+      </div>
+      <div class="card">
+        <h3>Assistência Técnica</h3>
+        <p>Conserto rápido e garantia de qualidade.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 TopCell - Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
